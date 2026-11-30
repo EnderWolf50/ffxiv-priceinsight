@@ -115,15 +115,15 @@ cc25a9ed77	UniversalisClientV2.cs	150	log	-	Invalid fallback status code
 1c6802f18a	UniversalisClientV2.cs	158	log	-	Universalis did not recognize any fallback worlds			
 00b24bb613	UniversalisClientV2.cs	166	log	-	Invalid fallback status code 			
 959c1b7858	UniversalisClientV2.cs	174	preserve	-	https://universalis.app/api/v3/market/overview/{0}/{1}			
-f97cddb278	UniversalisClientV2.cs	188	parser	-	\u9678\u884c\u9ce5			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-d8b8aee115	UniversalisClientV2.cs	188	preserve	-	\u7e41\u4e2d\u670d			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-3baaabafc8	UniversalisClientV2.cs	189	parser	-	\u9646\u884c\u9e1f			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-dcdb4ad545	UniversalisClientV2.cs	189	parser	-	\u83ab\u53e4\u529b			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-b3a8622cd4	UniversalisClientV2.cs	189	parser	-	\u732b\u5c0f\u80d6			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-a9135b6249	UniversalisClientV2.cs	189	parser	-	\u8c46\u8c46\u67f4			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-7d7ea30a52	UniversalisClientV2.cs	189	preserve	-	\u4e2d\u56fd			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-e6a98c3ab0	UniversalisClientV2.cs	190	parser	-	\ud55c\uad6d			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-68a9ff2e86	UniversalisClientV2.cs	190	preserve	-	\ud55c\uad6d			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+f97cddb278	UniversalisClientV2.cs	188	parser	-	陸行鳥			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+d8b8aee115	UniversalisClientV2.cs	188	preserve	-	繁中服			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+3baaabafc8	UniversalisClientV2.cs	189	parser	-	陆行鸟			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+dcdb4ad545	UniversalisClientV2.cs	189	parser	-	莫古力			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+b3a8622cd4	UniversalisClientV2.cs	189	parser	-	猫小胖			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+a9135b6249	UniversalisClientV2.cs	189	parser	-	豆豆柴			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+7d7ea30a52	UniversalisClientV2.cs	189	preserve	-	中国			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+e6a98c3ab0	UniversalisClientV2.cs	190	parser	-	한국			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
+68a9ff2e86	UniversalisClientV2.cs	190	preserve	-	한국			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
 76eefce386	UniversalisClientV2.cs	191	translate	P0	unknown	Unknown=未知#Addon:369:0	未知	Translated when the price tooltip renders the region.
 d7c64eb231	UnixMilliDateTimeConverter.cs	22	log	-	Expected date object value.			
 1f76fbc0b0	UnixMilliDateTimeConverter.cs	41	log	-	Expected date object value.			
