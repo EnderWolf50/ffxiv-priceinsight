@@ -16,9 +16,13 @@ public class PriceInsightPlugin : IDalamudPlugin {
     public UniversalisClientV2 UniversalisClientV2 { get; }
 
     private readonly ConfigUI configUi;
+    private readonly IDalamudPluginInterface pluginInterface;
+    private readonly CommandInfo commandInfo;
 
     public PriceInsightPlugin(IDalamudPluginInterface pluginInterface) {
         Service.Initialize(pluginInterface);
+        this.pluginInterface = pluginInterface;
+        Loc.Init(pluginInterface);
 
         Configuration = Configuration.Get(pluginInterface);
 
@@ -28,7 +32,10 @@ public class PriceInsightPlugin : IDalamudPlugin {
         Hooks = new Hooks(this);
         configUi = new ConfigUI(this);
 
-        Service.CommandManager.AddHandler("/priceinsight", new CommandInfo((_, _) => OpenConfigUI()) { HelpMessage = "Price Insight Configuration Menu" });
+        commandInfo = new CommandInfo((_, _) => OpenConfigUI());
+        UpdateCommandHelp(pluginInterface.UiLanguage);
+        Service.CommandManager.AddHandler("/priceinsight", commandInfo);
+        pluginInterface.LanguageChanged += UpdateCommandHelp;
 
         Service.AddonLifecycle.RegisterListener(AddonEvent.PostRequestedUpdate, ["Inventory", "InventoryLarge", "InventoryExpansion"], HandleInventoryUpdate);
         Service.AddonLifecycle.RegisterListener(AddonEvent.PreSetup, "InventoryBuddy", HandleSaddlebagOpen);
@@ -104,11 +111,16 @@ public class PriceInsightPlugin : IDalamudPlugin {
         }
     }
 
+    private void UpdateCommandHelp(string language) {
+        commandInfo.HelpMessage = Loc.T("Price Insight Configuration Menu");
+    }
+
     private void OpenConfigUI() {
         configUi.SettingsVisible = true;
     }
 
     public void Dispose() {
+        pluginInterface.LanguageChanged -= UpdateCommandHelp;
         Service.CommandManager.RemoveHandler("/priceinsight");
         Service.ClientState.Logout -= ClearCache;
         Service.ClientState.Login -= ClientOnLogin;
@@ -117,5 +129,6 @@ public class PriceInsightPlugin : IDalamudPlugin {
         ItemPriceLookup.Dispose();
         UniversalisClientV2.Dispose();
         configUi.Dispose();
+        Loc.Dispose();
     }
 }

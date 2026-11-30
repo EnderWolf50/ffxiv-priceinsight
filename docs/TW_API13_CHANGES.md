@@ -15,6 +15,7 @@
 ## Changes
 
 - `UniversalisClientV2.cs`, `ItemPriceLookup.cs`, `MarketBoardData.cs` (`02c4990`): when the aggregated endpoint lists items in `failedItems`, or returns 400 because every requested item is off Universalis' marketable list, query `/api/v3/market/overview` for the home data center's worlds (three at a time), falling back to one world per request when Universalis rejects the list, and build the statistics from those listings and sales. Dyes that global 7.5 consolidated are still sold on the Taiwan 7.3 client, so without this they show no price. Data center 陸行鳥 is labelled 繁中服 instead of `unknown`. The user chose this port on 2026-11-28, accepting that it comes with the reference's general lookup changes from `d41cd5c`: direct tooltip requests jump ahead of inventory prefetch, batches shrink from 50 to 10 or 30 items, a failed item waits five minutes before another request, and an item with no data is cached for ten minutes instead of ninety. The averaged price and daily sale velocity for fallback items are computed from the overview's recent sales, not by Universalis' aggregation.
+- Added a Traditional Chinese (Taiwan) interface for the settings, market-board tooltip and command help in `ConfigUI.cs`, `ItemPriceTooltip.cs` and `PriceInsightPlugin.cs`. `Loc.cs` loads the 46-entry `Localization/zh-TW.json` catalog embedded by `PriceInsight.csproj` when Dalamud language is `tw` and uses English otherwise. `docs/zh-TW-inventory.tsv` records the audit. The punchline and description are translated directly in `PriceInsight.yaml`.
 
 ## Build and package
 
@@ -50,6 +51,7 @@ Pending in the Taiwan client:
 - World selection.
 - The price and sales statistics.
 - A consolidated dye such as item 5729 素雪白染劑 shows a price through the overview fallback, and the region reads 繁中服.
+- Set the Dalamud language to `tw` and check the settings, command help and market-board tooltip, including the loading, unavailable and error messages, in Traditional Chinese. Switch Dalamud to English and check that those strings display in English.
 
 ## Rebase policy
 
