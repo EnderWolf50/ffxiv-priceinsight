@@ -98,10 +98,10 @@ fa095b3313	PriceInsightPlugin.cs	42	internal-id	-	InventoryRetainerLarge
 cbe4e37470	PriceInsightPlugin.cs	110	log	-	Failed to process update			
 b13e1fa2e8	PriceInsightPlugin.cs	115	translate	P0	Price Insight Configuration Menu		Price Insight 設定選單	
 d08c95a35d	PriceInsightPlugin.cs	124	preserve	-	/priceinsight			
-0225c03bce	UniversalisClientV2.cs	17	translate	P0	Japan	Japan=日本#Lobby:812:3	日本	Region-name portion of the cited Lobby label. Translated when the price tooltip renders it.
-b8743f362f	UniversalisClientV2.cs	17	translate	P0	North-America	!North=北#Addon:12297:0;North America=北美#Lobby:813:3	北美	Region-name portion of the cited Lobby label. Translated when the price tooltip renders it.
-f02c01f752	UniversalisClientV2.cs	17	translate	P0	Europe	Europe=歐洲#Lobby:814:3	歐洲	Region-name portion of the cited Lobby label. Translated when the price tooltip renders it.
-1a95e47f2e	UniversalisClientV2.cs	17	translate	P0	Oceania	Oceania=大洋洲#Lobby:815:3	大洋洲	Region-name portion of the cited Lobby label. Translated when the price tooltip renders it.
+0225c03bce	UniversalisClientV2.cs	17	translate	P0	Japan	Japan=日本#Lobby:812:3	日本	wrapped at use: ItemPriceTooltip.cs:281 Region-name portion of the cited Lobby label. Translated when the price tooltip renders it.
+b8743f362f	UniversalisClientV2.cs	17	translate	P0	North-America	!North=北#Addon:12297:0;North America=北美#Lobby:813:3	北美	wrapped at use: ItemPriceTooltip.cs:281 Region-name portion of the cited Lobby label. Translated when the price tooltip renders it.
+f02c01f752	UniversalisClientV2.cs	17	translate	P0	Europe	Europe=歐洲#Lobby:814:3	歐洲	wrapped at use: ItemPriceTooltip.cs:281 Region-name portion of the cited Lobby label. Translated when the price tooltip renders it.
+1a95e47f2e	UniversalisClientV2.cs	17	translate	P0	Oceania	Oceania=大洋洲#Lobby:815:3	大洋洲	wrapped at use: ItemPriceTooltip.cs:281 Region-name portion of the cited Lobby label. Translated when the price tooltip renders it.
 8674445293	UniversalisClientV2.cs	29	external-schema	-	PriceInsight/{0} ({1}) Dalamud/{2}			
 0563dd3325	UniversalisClientV2.cs	36	preserve	-	https://universalis.app/api/v2/aggregated/{0}/{1}			
 ba16945065	UniversalisClientV2.cs	40	log	-	Invalid status code 			
@@ -124,6 +124,6 @@ a9135b6249	UniversalisClientV2.cs	189	parser	-	豆豆柴			Existing regional lab
 7d7ea30a52	UniversalisClientV2.cs	189	preserve	-	中国			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
 e6a98c3ab0	UniversalisClientV2.cs	190	parser	-	한국			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
 68a9ff2e86	UniversalisClientV2.cs	190	preserve	-	한국			Existing regional label or matcher, recorded with Unicode escapes for the inventory linter.
-76eefce386	UniversalisClientV2.cs	191	translate	P0	unknown	Unknown=未知#Addon:369:0	未知	Translated when the price tooltip renders the region.
+76eefce386	UniversalisClientV2.cs	191	translate	P0	unknown	Unknown=未知#Addon:369:0	未知	wrapped at use: ItemPriceTooltip.cs:281 Translated when the price tooltip renders the region.
 d7c64eb231	UnixMilliDateTimeConverter.cs	22	log	-	Expected date object value.			
 1f76fbc0b0	UnixMilliDateTimeConverter.cs	41	log	-	Expected date object value.			
