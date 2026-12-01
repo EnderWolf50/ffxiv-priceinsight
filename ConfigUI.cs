@@ -20,7 +20,7 @@ internal class ConfigUI(PriceInsightPlugin plugin) : IDisposable {
         }
 
         var conf = plugin.Configuration;
-        if (ImGui.Begin(Loc.T("Price Insight Config"), ref settingsVisible,
+        if (ImGui.Begin(Loc.T("Price Insight Config") + "###Price Insight Config", ref settingsVisible,
                 ImGuiWindowFlags.NoResize | ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoScrollWithMouse | ImGuiWindowFlags.AlwaysAutoResize)) {
             var configValue = conf.RefreshWithAlt;
             if (ImGui.Checkbox(Loc.T("Tap Alt to refresh prices"), ref configValue)) {
