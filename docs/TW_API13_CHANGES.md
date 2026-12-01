@@ -18,6 +18,7 @@
 - Added a Traditional Chinese (Taiwan) interface for the settings, market-board tooltip and command help in `ConfigUI.cs`, `ItemPriceTooltip.cs` and `PriceInsightPlugin.cs`. `Loc.cs` loads the 46-entry `Localization/zh-TW.json` catalog embedded by `PriceInsight.csproj` when Dalamud language is `tw` and uses English otherwise. `docs/zh-TW-inventory.tsv` records the audit. The punchline and description are translated directly in `PriceInsight.yaml`.
 - Traditional Chinese, gap round: the settings window title 「Price Insight 設定」 is now in the catalog (its row had been left `preserve`) and keeps the stable ID `###Price Insight Config` in `ConfigUI.cs`.
 - Traditional Chinese, review fixes: the settings window title uses `Loc.Label("Price Insight Config")`, so in English the window ID is upstream's `Price Insight Config` again (the unconditional `###` suffix had changed it and lost the saved position).
+- Traditional Chinese World glossary update (2026-12-01): replaced `World` with `伺服器` across `Localization/zh-TW.json` (settings in `ConfigUI.cs` and home-world tooltip prefix in `ItemPriceTooltip.cs`).
 
 ## Build and package
 
@@ -56,6 +57,7 @@ Pending in the Taiwan client:
 - A consolidated dye such as item 5729 素雪白染劑 shows a price through the overview fallback, and the region reads 繁中服.
 - Set the Dalamud language to `tw` and check the settings, command help and market-board tooltip, including the loading, unavailable and error messages, in Traditional Chinese. Switch Dalamud to English and check that those strings display in English.
 - Settings window after the review fixes: in English it opens where it was saved before the localization; under `tw` a moved window reopens where it was left.
+- World glossary update: with Dalamud language `tw`, check the Price Insight settings (`伺服器`, `原始伺服器`) and item tooltip (`原始伺服器（...）：`), and verify English returns under English.
 
 ## Rebase policy
 

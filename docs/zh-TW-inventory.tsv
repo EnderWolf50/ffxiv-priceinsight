@@ -3,25 +3,25 @@ id	file	line	state	priority	en	terms	zh	note
 1477c0367b	ConfigUI.cs	26	translate	P1	Tap Alt to refresh prices	Price=價格#Addon:357:0	按一下 Alt 更新價格	
 91b5c326ea	ConfigUI.cs	32	translate	P1	Prefetch prices for items in inventory	Price=價格#Addon:357:0;Item=道具#Addon:355:0;Inventory=背包#Addon:12209:0	預先取得背包內道具的價格	
 94dc6c536a	ConfigUI.cs	37	translate	P1	Prefetch prices for all items in inventory, chocobo saddlebag and retainer when logging in.	Price=價格#Addon:357:0;Item=道具#Addon:355:0;Inventory=背包#Addon:12209:0;Chocobo Saddlebag=陸行鳥鞍囊#Addon:882:0;Retainer=僱員#Addon:532:0	登入時預先取得背包、陸行鳥鞍囊及僱員持有的所有道具價格。	
-41afc9a4d1	ConfigUI.cs	40	translate	P1	Use current world as home world	Current World=目前 World#Addon:12516:0;Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	將目前 World 視為原始 World	
-924ffd3603	ConfigUI.cs	46	translate	P1	"The current world you're on will be considered your ""home world"".\nUseful if you're datacenter travelling and want to see prices there."	Current World=目前 World#Addon:12516:0;Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;Visit Another Data Center=前往其他DC遊玩#Lobby:1150:3;Price=價格#Addon:357:0	你所在的目前 World 會被視為「原始 World」。\n前往其他DC遊玩且想查看當地價格時很方便。	
+41afc9a4d1	ConfigUI.cs	40	translate	P1	Use current world as home world	!Current World=目前 World#Addon:12516:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	將目前伺服器視為原始伺服器	
+924ffd3603	ConfigUI.cs	46	translate	P1	"The current world you're on will be considered your ""home world"".\nUseful if you're datacenter travelling and want to see prices there."	!Current World=目前 World#Addon:12516:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;Visit Another Data Center=前往其他DC遊玩#Lobby:1150:3;Price=價格#Addon:357:0;World=伺服器#glossary	你所在的目前伺服器會被視為「原始伺服器」。\n前往其他DC遊玩且想查看當地價格時很方便。	
 3210b708e2	ConfigUI.cs	51	translate	P1	Show cheapest price in:	Price=價格#Addon:357:0	顯示以下範圍的最低價格：	
 29b40a44aa	ConfigUI.cs	54	translate	P1	Region	Region=區域#Addon:870:0	區域	
 e75ff8e6cc	ConfigUI.cs	61	translate	P1	Datacenter	Data Center=DC#Lobby:802:3	DC	
-731a662a73	ConfigUI.cs	67	translate	P1	Home world	Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	原始 World	
+731a662a73	ConfigUI.cs	67	translate	P1	Home world	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	原始伺服器	
 f545466993	ConfigUI.cs	76	translate	P1	Show most recent purchase in:	Purchase=購買#Addon:6956:0	顯示以下範圍的最近一次購買：	
 5cd1c91a51	ConfigUI.cs	79	translate	P1	Region	Region=區域#Addon:870:0	區域	
 c2bb952802	ConfigUI.cs	86	translate	P1	Datacenter	Data Center=DC#Lobby:802:3	DC	
-1687d3ad0a	ConfigUI.cs	92	translate	P1	Home world	Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	原始 World	
+1687d3ad0a	ConfigUI.cs	92	translate	P1	Home world	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	原始伺服器	
 e88b5399eb	ConfigUI.cs	101	translate	P1	Show sales per day		顯示每日銷量	
 2d60b71f5b	ConfigUI.cs	101	translate	P1	Do not show		不顯示	
-866edebf98	ConfigUI.cs	101	translate	P1	World	World=World#Addon:13634:0;!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World名#Addon:15833:0	World	
+866edebf98	ConfigUI.cs	101	translate	P1	World	World=伺服器#glossary	伺服器	
 fb12ac88e3	ConfigUI.cs	101	translate	P1	Datacenter	Data Center=DC#Lobby:802:3	DC	
 334c18824c	ConfigUI.cs	101	translate	P1	Region	Region=區域#Addon:870:0	區域	
 81045436ef	ConfigUI.cs	106	translate	P1	Show the average sales per day based on sales of the last 4 days.		顯示依最近 4 天的銷量計算的平均每日銷量。	
 9419d08ade	ConfigUI.cs	109	translate	P1	Show average sale price		顯示平均售價	
 30ab9573bb	ConfigUI.cs	109	translate	P1	Do not show		不顯示	
-b90db21da4	ConfigUI.cs	109	translate	P1	World	World=World#Addon:13634:0;!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World名#Addon:15833:0	World	
+b90db21da4	ConfigUI.cs	109	translate	P1	World	World=伺服器#glossary	伺服器	
 65dc2dec06	ConfigUI.cs	109	translate	P1	Datacenter	Data Center=DC#Lobby:802:3	DC	
 8dd07185c7	ConfigUI.cs	109	translate	P1	Region	Region=區域#Addon:870:0	區域	
 3a7ce267df	ConfigUI.cs	114	translate	P1	Show the average sale price based on sales of the last 4 days.		顯示依最近 4 天的銷售資料計算的平均售價。	
@@ -29,8 +29,8 @@ b90db21da4	ConfigUI.cs	109	translate	P1	World	World=World#Addon:13634:0;!World=�
 75840b0459	ConfigUI.cs	122	translate	P1	Show the price of the hovered stack if sold at the given unit price.	!the Price=死亡誘惑#Action:10278:0;Unit Price=單價#Addon:1972:0;Price=價格#Addon:357:0;!Stack=數量#Addon:4613:0	顯示游標所指的一疊道具按所示單價出售時的價格。	glossary: stack=疊
 79754a0de6	ConfigUI.cs	125	translate	P1	Show age of data		顯示資料更新時間	
 2074569cea	ConfigUI.cs	130	translate	P1	Show when the price info was last refreshed.\nCan be turned off to reduce tooltip bloat.	Price=價格#Addon:357:0;!the Price=死亡誘惑#Action:10278:0	顯示價格資訊的上次更新時間。\n可關閉以精簡提示。	
-cf50662640	ConfigUI.cs	133	translate	P1	Show datacenter for foreign worlds	Data Center=DC#Lobby:802:3;World=World#Addon:13634:0	顯示其他 World 所屬的 DC	
-fdf21276b0	ConfigUI.cs	138	translate	P1	Show the datacenter for worlds from other datacenters when displaying prices for the entire region.\nCan be turned off to reduce tooltip bloat.	Data Center=DC#Lobby:802:3;World=World#Addon:13634:0;Price=價格#Addon:357:0;Region=區域#Addon:870:0	顯示整個區域的價格時，顯示其他 DC 的 World 所屬的 DC。\n可關閉以精簡提示。	
+cf50662640	ConfigUI.cs	133	translate	P1	Show datacenter for foreign worlds	Data Center=DC#Lobby:802:3;World=伺服器#glossary	顯示其他伺服器所屬的 DC	
+fdf21276b0	ConfigUI.cs	138	translate	P1	Show the datacenter for worlds from other datacenters when displaying prices for the entire region.\nCan be turned off to reduce tooltip bloat.	Data Center=DC#Lobby:802:3;World=伺服器#glossary;Price=價格#Addon:357:0;Region=區域#Addon:870:0	顯示整個區域的價格時，顯示其他 DC 的伺服器所屬的 DC。\n可關閉以精簡提示。	
 35b51a8a49	ConfigUI.cs	141	translate	P1	Always display NQ and HQ prices	Price=價格#Addon:357:0;NQ=普通#Addon:1434:0;!HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	一律顯示普通與優質道具的價格	
 2b5935ee60	ConfigUI.cs	146	translate	P1	Show the prices for both NQ and HQ of an item.\nWhen turned off will only display price for the current quality (use Ctrl to switch between NQ and HQ).	Item=道具#Addon:355:0;Price=價格#Addon:357:0;NQ=普通#Addon:1434:0;!HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	顯示道具的普通與優質價格。\n關閉後只顯示目前品質的價格（按 Ctrl 切換普通與優質）。	
 a2ac15ea3a	ConfigUI.cs	154	translate	P1	Include all datacenters available via datacenter traveling.	Data Center=DC#Lobby:802:3;Visit Another Data Center=前往其他DC遊玩#Lobby:1150:3	納入所有可透過「前往其他DC遊玩」抵達的 DC。	
@@ -61,14 +61,14 @@ f5c74d276b	ItemPriceTooltip.cs	182	translate	P0	\n  Cheapest (		\n  最低價 (
 2c1c47d93e	ItemPriceTooltip.cs	187	preserve	-	): 			
 1513e12f70	ItemPriceTooltip.cs	199	translate	P0	\n  Cheapest (		\n  最低價 (	
 522cf5fcfb	ItemPriceTooltip.cs	201	preserve	-	{0}): 			
-b9fd0cdc36	ItemPriceTooltip.cs	213	translate	P0	\n  Home ({0}): 	Home World=原始 World#Addon:4728:0	\n  原始 World（{0}）：	
+b9fd0cdc36	ItemPriceTooltip.cs	213	translate	P0	\n  Home ({0}): 	!Home World=原始 World#Addon:4728:0	\n  原始伺服器（{0}）：	
 083bca239e	ItemPriceTooltip.cs	226	preserve	-	\n			
 7631e401af	ItemPriceTooltip.cs	227	translate	P0	Most Recent Purchase:	Purchase=購買#Addon:6956:0;!Purchase=確定#Addon:6976:0;!Purchase=用不了也要買#Addon:11512:0	最近一次購買：	
 ccbe027e86	ItemPriceTooltip.cs	240	translate	P0	\n  Region (	Region=區域#Addon:870:0	\n  區域 (	
 6f4ebdb84b	ItemPriceTooltip.cs	242	preserve	-	{0} {1}): 			
 29ee4c4dd1	ItemPriceTooltip.cs	254	translate	P0	\n  Datacenter (	Data Center=DC#Lobby:802:3	\n  DC (	
 a38f947e52	ItemPriceTooltip.cs	256	preserve	-	{0}): 			
-6da059ed46	ItemPriceTooltip.cs	268	translate	P0	\n  Home ({0}): 	Home World=原始 World#Addon:4728:0	\n  原始 World（{0}）：	
+6da059ed46	ItemPriceTooltip.cs	268	translate	P0	\n  Home ({0}): 	!Home World=原始 World#Addon:4728:0	\n  原始伺服器（{0}）：	
 c0736a839d	ItemPriceTooltip.cs	286	preserve	-	\n			
 0c6865c4e5	ItemPriceTooltip.cs	287	translate	P0	Average sale price ({0}): 	!Average=中型#Addon:3844:0;!Average=一般#Addon:12484:0;!Average=一般尺寸#Addon:13619:0;!Average=普普通通#Addon:15179:0	平均售價（{0}）：	
 1623da56e7	ItemPriceTooltip.cs	301	preserve	-	\n			
