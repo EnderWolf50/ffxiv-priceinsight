@@ -465,8 +465,10 @@ file class Entry {
         if (e == null || e.price == null)
             return null;
         string? world = null, datacenter = null;
-        if (e.worldId != null) {
-            (world, datacenter, _) = UniversalisClientV2.WorldLookup[e.worldId.Value];
+        // Universalis can name a world the client's World sheet lacks (world 2400 on the Taiwan 7.3 client).
+        // Keep the price and leave the world unnamed, as the overview path's ToListing does.
+        if (e.worldId != null && UniversalisClientV2.WorldLookup.TryGetValue(e.worldId.Value, out var w)) {
+            (world, datacenter, _) = w;
         }
 
         return new Listing { Price = e.price.Value, Time = e.timestamp, World = world, Datacenter = datacenter };
