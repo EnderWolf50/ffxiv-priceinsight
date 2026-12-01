@@ -1,6 +1,5 @@
 id	file	line	state	priority	en	terms	zh	note
 01356e1b55	ConfigUI.cs	23	translate	P0	Price Insight Config		Price Insight 設定	
-dbe26f8810	ConfigUI.cs	23	internal-id	-				
 1477c0367b	ConfigUI.cs	26	translate	P1	Tap Alt to refresh prices	Price=價格#Addon:357:0	按一下 Alt 更新價格	
 91b5c326ea	ConfigUI.cs	32	translate	P1	Prefetch prices for items in inventory	Price=價格#Addon:357:0;Item=道具#Addon:355:0;Inventory=背包#Addon:12209:0	預先取得背包內道具的價格	
 94dc6c536a	ConfigUI.cs	37	translate	P1	Prefetch prices for all items in inventory, chocobo saddlebag and retainer when logging in.	Price=價格#Addon:357:0;Item=道具#Addon:355:0;Inventory=背包#Addon:12209:0;Chocobo Saddlebag=陸行鳥鞍囊#Addon:882:0;Retainer=僱員#Addon:532:0	登入時預先取得背包、陸行鳥鞍囊及僱員持有的所有道具價格。	
