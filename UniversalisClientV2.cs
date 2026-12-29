@@ -18,6 +18,10 @@ public class UniversalisClientV2 : IDisposable {
     internal static readonly Dictionary<uint, (string Name, string DcName, string Region)> WorldLookup = Service.DataManager.GetExcelSheet<World>()
         .ToDictionary(w => w.RowId, w => (w.Name.ExtractText(), w.DataCenter.Value.Name.ExtractText(), GetRegionName(w)));
 
+    // Test worlds the Taiwan client's World sheet puts in the 陸行鳥 data center. Universalis does not know them and rejects
+    // any world list naming one. IsPublic cannot tell them apart: the sheet has it false for the live worlds too.
+    private static readonly HashSet<uint> TaiwanTestWorlds = [4000, 4001, 4002, 4020, 4021, 4023, 4024];
+
     private readonly HappyEyeballsCallback happyEyeballsCallback;
     private readonly HttpClient httpClient;
 
@@ -108,7 +112,7 @@ public class UniversalisClientV2 : IDisposable {
         // global marketable-item list. Keep the fallback bounded to the current data center;
         // on the Traditional Chinese service this also covers the entire region.
         var worldIds = WorldLookup
-            .Where(w => w.Value.DcName == homeWorld.DcName)
+            .Where(w => w.Value.DcName == homeWorld.DcName && !TaiwanTestWorlds.Contains(w.Key))
             .Select(w => w.Key)
             .OrderBy(w => w)
             .ToArray();
@@ -116,7 +120,7 @@ public class UniversalisClientV2 : IDisposable {
             return null;
 
         var regionWorldIds = WorldLookup
-            .Where(w => w.Value.Region == homeWorld.Region)
+            .Where(w => w.Value.Region == homeWorld.Region && !TaiwanTestWorlds.Contains(w.Key))
             .Select(w => w.Key)
             .ToHashSet();
         var dcCoversRegion = regionWorldIds.SetEquals(worldIds);

@@ -21,6 +21,8 @@
 - `UniversalisClientV2.cs` (2026-12-01): a listing whose world the client's `World` sheet lacks no longer fails the whole aggregated batch. Universalis returned world 2400, which the Taiwan 7.3 sheet does not have, and the direct `WorldLookup[...]` in `Entry`'s conversion to `Listing` threw `KeyNotFoundException`, so all items in that request got no price. The conversion now uses `TryGetValue` and keeps the price with world and data center left null, as the overview fallback's `ToListing` already did; the tooltip skips cheapest-world and cheapest-DC lines whose name is null. The other two direct lookups index the player's own world (`ToMarketBoardData`), which comes from the client's own sheet, and the overview one is reached only after `GetMarketBoardOverview` checks it with `TryGetValue`.
 - Traditional Chinese World glossary update (2026-12-01): replaced `World` with `伺服器` across `Localization/zh-TW.json` (settings in `ConfigUI.cs` and home-world tooltip prefix in `ItemPriceTooltip.cs`).
 
+- `UniversalisClientV2.cs` (2026-12-30, our own fix; the reference's `api13-tw` has the same code): the overview fallback asked for every world the client's `World` sheet puts in 陸行鳥, including the seven test worlds 4000, 4001, 4002, 4020, 4021, 4023 and 4024. Universalis knows only 4028 to 4035 and answers 404 for a list naming any other, so each item took 16 requests instead of one, logged seven `does not recognize worldId` warnings, ran into `TooManyRequests`, and lost its data center and region prices because the data center counted as incomplete. `GetMarketBoardOverview` now leaves the test worlds out of the data center and region lists. They are listed by ID because the sheet has `IsPublic` false for the live Taiwan worlds too.
+
 ## Build and package
 
 `$DALAMUD_HOME` (machine-local environment variable) points at the Taiwan Dalamud API 13 injector directory. The commands pass it explicitly as `DalamudLibPath`.
@@ -59,6 +61,7 @@ Pending in the Taiwan client:
 - Set the Dalamud language to `tw` and check the settings, command help and market-board tooltip, including the loading, unavailable and error messages, in Traditional Chinese. Switch Dalamud to English and check that those strings display in English.
 - Settings window after the review fixes: in English it opens where it was saved before the localization; under `tw` a moved window reopens where it was left.
 - Unknown-world fix: hover item tooltips (including an inventory with many items, so prefetch batches run); prices appear and the Dalamud log has no `KeyNotFoundException` from `UniversalisClientV2`.
+- Test worlds: open an inventory holding consolidated dyes (such as item 5729 素雪白染劑); the log has no `does not recognize worldId` or `TooManyRequests` from PriceInsight, and the tooltip shows the data center price as well as the home world's.
 - World glossary update: with Dalamud language `tw`, check the Price Insight settings (`伺服器`, `原始伺服器`) and item tooltip (`原始伺服器（...）：`), and verify English returns under English.
 
 ## Rebase policy
